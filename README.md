@@ -90,7 +90,66 @@
   <a href="https://twitter.com/YOUR-TWITTER"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=Twitter&logoColor=white"></a>
 </p>
 
+---<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:0B3D91&height=200&section=header&text=Hi%20there,%20I'm%20Abhishek%20Singh%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=BCA%20Student%20%7C%20Software%20%26%20Web%20Developer&descAlignY=58&descSize=18" alt="Header Banner" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Clean+Code+with+Java+%26+Python;Crafting+Responsive+Websites+with+HTML%2C+CSS+%26+JS;Passionate+About+Problem+Solving+%26+Open+Source)](https://git.io/typing-svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-singh-3b4b6a418)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:askkushwaha5613@gmail.com)
+
+</div>
+
 ---
+
+### 🚀 About Me
+
+- 🎓 **Education:** Pursuing Bachelor of Computer Applications (BCA)
+- 💻 **Core Focus:** Object-Oriented Programming in Java, Python scripting, and Frontend Web Development
+- 🌱 **Currently Exploring:** Data Structures & Algorithms, Modern JavaScript, and Version Control workflows
+- 🎯 **Goal:** Building practical, real-world software projects and growing as a Full-Stack Developer
+- 📫 **Reach me at:** [askkushwaha5613@gmail.com](mailto:askkushwaha5613@gmail.com)
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Programming Languages**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Web Technologies**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Version Control & Tools**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+
+![Abhishek's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhicodex20&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhicodex20&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+### 🔥 GitHub Streak
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=abhicodex20&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+</div>
 
 <p align="center"><i>⭐ From <a href="https://github.com/abhicodex20">abhicodex20</a> — Thanks for stopping by!</i></p>
 
