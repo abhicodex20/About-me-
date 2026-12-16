@@ -1,18 +1,3 @@
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:0B3D91&height=220&section=header&text=Hi%20there,%20I'm%20Abhi%20%F0%9F%91%8B&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cloud%20Computing%20Engineer&descAlignY=55&descSize=20" alt="Header Banner" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=Cloud+Computing+Engineer;AWS+%7C+Azure+%7C+GCP+Enthusiast;DevOps+%26+Infrastructure+as+Code;Automating+the+Cloud%2C+One+Pipeline+at+a+Time" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abhishek-singh-3b4b6a418"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:askkushwaha5613@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
-</p>
-
----
 
 ### 🚀 About Me
 
